@@ -1,0 +1,407 @@
+Build a complete React Native + Expo application called “Ticket Life”.
+
+==================================================
+CORE IDEA
+==================================================
+
+Ticket Life is a cinematic memory journaling app where users transform personal photos into beautiful ticket-style memory cards.
+
+The app experience is minimal, emotional, fluid, premium, tactile, and heavily inspired by Apple’s iOS 18 design philosophy.
+
+This is NOT an Android Material Design app.
+
+DO NOT use:
+- Material You
+- generic Android cards
+- neon colors
+- transparent glassmorphism
+- liquid glass
+- cluttered layouts
+- cheap gradients
+- startup-style UI
+
+The app must feel:
+- calm
+- cinematic
+- emotional
+- tactile
+- minimal
+- premium
+- smooth
+- deeply polished
+
+The PRIMARY focus is:
+USER EXPERIENCE + FLUIDITY + MOTION DESIGN.
+
+==================================================
+TECH STACK
+==================================================
+
+Framework:
+- React Native
+- Expo
+
+Styling:
+- NativeWind
+
+Navigation:
+- React Navigation
+
+Animation:
+- React Native Reanimated
+- Gesture Handler
+- Moti
+
+Storage:
+- AsyncStorage
+
+Image Features:
+- Expo Image Picker
+- Expo Camera
+
+Sharing:
+- react-native-view-shot
+- expo-sharing
+
+==================================================
+PROJECT STRUCTURE
+==================================================
+
+Create clean scalable architecture:
+
+/assets
+/components
+/screens
+/navigation
+/hooks
+/storage
+/utils
+/constants
+/animations
+
+==================================================
+COLOR SYSTEM
+==================================================
+
+ONLY use this palette:
+
+#f8f9fa
+#e9ecef
+#dee2e6
+#ced4da
+#adb5bd
+#6c757d
+#495057
+#343a40
+#212529
+
+Dark mode first.
+
+Main background:
+#212529
+
+Secondary surfaces:
+#343a40
+
+Elevated surfaces:
+#495057
+
+Text:
+Primary:
+#f8f9fa
+
+Secondary:
+#adb5bd
+
+Dividers:
+#495057
+
+DO NOT add random colors.
+
+==================================================
+VISUAL STYLE
+==================================================
+
+Use Apple-inspired design language:
+- continuous corners
+- smooth curves
+- cinematic spacing
+- soft shadows
+- layered depth
+- matte surfaces
+- subtle mesh gradients
+- premium minimalism
+- elegant typography
+
+NO transparent glass UI.
+
+NO frosted glass cards.
+
+Use:
+- solid dark surfaces
+- layered lighting
+- soft gradients
+- subtle ambient highlights
+
+The app should feel physically grounded.
+
+==================================================
+ANIMATION SYSTEM
+==================================================
+
+This app must feel extremely fluid.
+
+Animations are purposeful and touch-driven.
+
+Requirements:
+- interruptible animations
+- spring physics
+- gesture-following transitions
+- touch-reactive UI
+- momentum-based motion
+- shared element transitions
+- responsive scaling
+- tactile interactions
+
+When tapping cards:
+the card morphs into the next screen.
+
+When dragging:
+the interface follows the finger precisely.
+
+Buttons:
+- depress physically
+- slightly scale
+- use spring motion
+
+Scrolling:
+- weighted
+- smooth
+- subtle parallax
+
+Transitions:
+- no hard cuts
+- no generic fades
+- no stiff Android motion
+
+Inspiration:
+- Apple Wallet
+- Apple Music
+- Apple Journal
+- Arc Browser
+- iOS 18 motion system
+
+==================================================
+TYPOGRAPHY
+==================================================
+
+Use:
+- Inter
+- SF Pro style
+- General Sans
+
+Typography should feel:
+- elegant
+- spacious
+- readable
+- cinematic
+
+Use large headers with strong whitespace.
+
+==================================================
+APP FLOW
+==================================================
+
+Splash Screen
+↓
+Home Screen
+↓
+Create Memory
+↓
+Ticket Editor
+↓
+Save / Share
+↓
+Gallery
+
+==================================================
+HOME SCREEN
+==================================================
+
+Build a premium cinematic home screen.
+
+Features:
+- large “Your Memories” heading
+- animated ticket carousel
+- floating create button
+- mesh gradient background
+- smooth scroll animations
+
+Ticket cards:
+- slightly react while scrolling
+- have layered shadows
+- subtly scale on touch
+
+==================================================
+CREATE SCREEN
+==================================================
+
+Features:
+- upload image
+- camera support
+- title input
+- location input
+- date input
+- short memory note
+
+The upload interaction should feel immersive and premium.
+
+Use:
+- animated image containers
+- floating matte cards
+- elegant spacing
+- soft transitions
+
+==================================================
+EDITOR SCREEN
+==================================================
+
+MOST IMPORTANT SCREEN.
+
+Create a live ticket editor.
+
+Users can:
+- preview ticket
+- switch styles
+- edit text live
+- move content slightly
+- export image
+
+The ticket must feel alive.
+
+Add:
+- paper texture
+- subtle film grain
+- layered lighting
+- perforation effects
+- soft shadows
+
+Interactions:
+- drag ticket
+- tilt/parallax
+- responsive scaling
+- spring motion
+
+==================================================
+GALLERY SCREEN
+==================================================
+
+Build a clean emotional archive experience.
+
+Features:
+- grid layout
+- fullscreen transitions
+- immersive viewing
+- smooth gesture navigation
+
+Opening a memory should feel:
+like opening a preserved emotional object.
+
+==================================================
+TICKET STYLES
+==================================================
+
+Create these ticket templates:
+
+1. Cinema Ticket
+2. Train Pass
+3. Concert Ticket
+4. Boarding Pass
+5. Retro Polaroid
+
+Each style should feel:
+- collectible
+- realistic
+- emotional
+- cinematic
+
+==================================================
+DATA STORAGE
+==================================================
+
+Use AsyncStorage.
+
+Store:
+- image
+- title
+- location
+- note
+- date
+- ticket style
+
+Implement:
+- create
+- edit
+- delete
+- load memories
+
+==================================================
+EXPORT SYSTEM
+==================================================
+
+Users can:
+- export ticket as image
+- save to device
+- share to apps
+
+==================================================
+PERFORMANCE
+==================================================
+
+Prioritize:
+- smooth FPS
+- responsive gestures
+- low memory usage
+- optimized rendering
+
+Avoid:
+- laggy blur effects
+- unnecessary rerenders
+- heavy GPU effects
+
+==================================================
+FINAL EXPERIENCE GOAL
+==================================================
+
+The app should feel like:
+“an Apple-designed emotional memory app running beautifully on Android.”
+
+Every interaction should feel:
+- fluid
+- tactile
+- intentional
+- cinematic
+- calming
+- premium
+
+Focus heavily on:
+- motion quality
+- interaction feel
+- polish
+- spacing
+- continuity
+- emotional design
+
+Generate the FULL application with:
+- navigation
+- reusable components
+- animations
+- ticket system
+- local storage
+- screen architecture
+- polished UI
+- responsive layouts
+- clean codebase
+- Expo compatibility
+- dark mode
+- Apple-style motion system

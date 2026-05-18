@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "Ticket Life"
+version = "1.0.0"
+id = "artifacts/ticket-life"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 24821
+
+[services.development]
+run = "pnpm --filter @workspace/ticket-life run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ticket-life", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/ticket-life", "run", "serve" ]
+
+[services.env]
+PORT = "24821"
+BASE_PATH = "/"
